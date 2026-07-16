@@ -235,7 +235,17 @@ img { max-width: 100%; display: block; }
 .services__grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 72px;
+  grid-template-rows: auto auto;
+  gap: 0 72px; /* pas d'écart vertical : la carte texte touche son diaporama */
+}
+
+/* Chaque service partage les rangées de la grille parente (subgrid) :
+   les deux cartes texte prennent la hauteur de la plus grande, et les
+   deux diaporamas démarrent et finissent donc au même niveau. */
+.service {
+  display: grid;
+  grid-row: span 2;
+  grid-template-rows: subgrid;
 }
 
 .service__card {
@@ -258,16 +268,15 @@ img { max-width: 100%; display: block; }
    ========================================================================== */
 .savoir-faire {
   margin-top: 96px;
-  padding-block: 98px 50px;
+  padding-block: 56px 48px;
 }
 
-/* Bande dégradée pleine largeur, 32 % d'opacité comme l'original */
+/* Bande dégradée pleine largeur, 32 % d'opacité comme l'original.
+   Elle épouse toute la hauteur de la section : le texte et le titre
+   restent toujours à l'intérieur du bloc. */
 .savoir-faire__gradient {
   position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 219px;
+  inset: 0;
   background: linear-gradient(to bottom, #F5F5F5, #7F7F7F);
   opacity: 0.32;
   pointer-events: none;
@@ -278,7 +287,7 @@ img { max-width: 100%; display: block; }
 
 .savoir-faire__titre {
   position: relative;
-  margin-top: 50px;
+  margin-top: 44px;
   text-transform: uppercase;
   font-weight: 300;
   font-size: clamp(18px, 2.4vw, 22px);
@@ -389,7 +398,7 @@ img { max-width: 100%; display: block; }
    RESPONSIVE
    ========================================================================== */
 @media (max-width: 1023px) {
-  .services__grid { gap: 48px; }
+  .services__grid { gap: 0 48px; }
 }
 
 @media (max-width: 767px) {
@@ -400,15 +409,16 @@ img { max-width: 100%; display: block; }
   .intro__card { padding: 28px 22px; }
   .intro__card p + p { margin-top: 18px; }
 
-  .services__grid { grid-template-columns: 1fr; gap: 40px; }
+  .services__grid { grid-template-columns: 1fr; gap: 40px 0; }
+  /* En une colonne, plus besoin d'aligner les hauteurs entre les deux services */
+  .service { display: block; }
 
   .service__card { padding: 28px 22px; }
   .service__card p + p { margin-top: 18px; }
 
   .slideshow--wide { aspect-ratio: 4 / 3; }
 
-  .savoir-faire { margin-top: 64px; padding-top: 64px; }
-  .savoir-faire__gradient { height: 160px; }
+  .savoir-faire { margin-top: 64px; padding-block: 40px 36px; }
 
   .contact__tel { font-size: 20px; }
 }
