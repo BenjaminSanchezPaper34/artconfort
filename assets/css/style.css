@@ -293,10 +293,9 @@ img { max-width: 100%; display: block; }
 }
 
 .local__card {
-  padding: 42px;
+  padding: 30px 36px;
   text-align: justify;
 }
-.local__card p + p { margin-top: 23px; }
 .local__card strong { font-weight: 700; }
 
 /* Quatre prestations en grille */
@@ -311,8 +310,7 @@ img { max-width: 100%; display: block; }
 .local__services li {
   background-color: var(--carte);
   border-radius: var(--radius);
-  padding: 28px 30px;
-  text-align: justify;
+  padding: 22px 26px;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 .local__services li:hover {
@@ -323,7 +321,7 @@ img { max-width: 100%; display: block; }
 .local__services h3 {
   font-size: 18px;
   font-weight: 700;
-  margin-bottom: 12px;
+  margin-bottom: 8px;
 }
 
 .local__services p { font-size: 16px; }
@@ -331,7 +329,7 @@ img { max-width: 100%; display: block; }
 /* FAQ dépliable */
 .local__faq {
   margin-top: 24px;
-  padding: 36px 42px 20px;
+  padding: 28px 36px 14px;
 }
 
 .local__faq h3 {
