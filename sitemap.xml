@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://sellerie-herault.fr/</loc>
+    <lastmod>2026-07-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://sellerie-herault.fr/assets/img/og-image.jpg</image:loc>
+      <image:title>Art &amp; Confort – Sellerie autour du bassin de Thau</image:title>
+    </image:image>
+  </url>
+</urlset>

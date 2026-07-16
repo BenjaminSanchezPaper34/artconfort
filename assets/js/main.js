@@ -1,0 +1,134 @@
+/* ==========================================================================
+   ART & CONFORT — interactions
+   - Diaporamas (fondu, flèches, swipe, autoplay pour la galerie principale)
+   - Smooth scroll Lenis + reveals GSAP/ScrollTrigger
+   - Année du copyright
+   ========================================================================== */
+
+(function () {
+  'use strict';
+
+  /* ---------- Année dynamique du copyright ---------- */
+  var annee = document.getElementById('annee');
+  if (annee) annee.textContent = new Date().getFullYear();
+
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ==========================================================
+     DIAPORAMAS
+     data-autoplay="3000" → défilement automatique (galerie
+     principale, comme sur le site d'origine) ; les autres sont
+     manuels. Swipe tactile pris en charge.
+     ========================================================== */
+  document.querySelectorAll('[data-slideshow]').forEach(function (root) {
+    var slides = root.querySelectorAll('.slideshow__slide');
+    if (slides.length < 2) return;
+
+    var index = 0;
+    var delay = parseInt(root.getAttribute('data-autoplay'), 10) || 0;
+    var timer = null;
+
+    function goTo(i) {
+      slides[index].classList.remove('is-active');
+      index = (i + slides.length) % slides.length;
+      slides[index].classList.add('is-active');
+    }
+
+    function next() { goTo(index + 1); }
+    function prev() { goTo(index - 1); }
+
+    /* Autoplay : relancé après chaque interaction manuelle */
+    function startAutoplay() {
+      if (!delay || reduceMotion) return;
+      stopAutoplay();
+      timer = setInterval(next, delay);
+    }
+    function stopAutoplay() {
+      if (timer) { clearInterval(timer); timer = null; }
+    }
+
+    root.querySelector('.slideshow__btn--next').addEventListener('click', function () {
+      next(); startAutoplay();
+    });
+    root.querySelector('.slideshow__btn--prev').addEventListener('click', function () {
+      prev(); startAutoplay();
+    });
+
+    /* Swipe tactile */
+    var touchX = null;
+    root.addEventListener('touchstart', function (e) {
+      touchX = e.touches[0].clientX;
+    }, { passive: true });
+    root.addEventListener('touchend', function (e) {
+      if (touchX === null) return;
+      var dx = e.changedTouches[0].clientX - touchX;
+      if (Math.abs(dx) > 40) { dx < 0 ? next() : prev(); startAutoplay(); }
+      touchX = null;
+    }, { passive: true });
+
+    /* L'autoplay ne tourne que lorsque le diaporama est visible */
+    if (delay && !reduceMotion && 'IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        entries[0].isIntersecting ? startAutoplay() : stopAutoplay();
+      }, { threshold: 0.3 }).observe(root);
+    } else {
+      startAutoplay();
+    }
+  });
+
+  /* ==========================================================
+     SMOOTH SCROLL + ANIMATIONS AU SCROLL
+     Lenis pour l'inertie, GSAP/ScrollTrigger pour les reveals.
+     Sans les librairies (CDN indisponible), le site reste
+     entièrement lisible : aucun état initial caché.
+     ========================================================== */
+  window.addEventListener('DOMContentLoaded', function () {
+    if (reduceMotion || typeof gsap === 'undefined') return;
+
+    document.body.classList.add('js-anim');
+
+    if (typeof ScrollTrigger !== 'undefined') {
+      gsap.registerPlugin(ScrollTrigger);
+    }
+
+    /* Smooth scroll Lenis, synchronisé avec ScrollTrigger */
+    if (typeof Lenis !== 'undefined') {
+      var lenis = new Lenis({ lerp: 0.1 });
+      lenis.on('scroll', function () {
+        if (typeof ScrollTrigger !== 'undefined') ScrollTrigger.update();
+      });
+      gsap.ticker.add(function (time) { lenis.raf(time * 1000); });
+      gsap.ticker.lagSmoothing(0);
+    }
+
+    /* Reveal : fondu + remontée de 40px à l'entrée dans le viewport */
+    document.querySelectorAll('.reveal').forEach(function (el) {
+      gsap.to(el, {
+        opacity: 1,
+        y: 0,
+        duration: 0.9,
+        ease: 'power2.out',
+        scrollTrigger: {
+          trigger: el,
+          start: 'top 85%',
+          once: true
+        }
+      });
+    });
+
+    /* Hero : la tagline et le logo s'estompent légèrement au scroll */
+    if (typeof ScrollTrigger !== 'undefined') {
+      gsap.to('.hero__logo, .hero__tagline', {
+        opacity: 0,
+        scale: 0.96,
+        ease: 'none',
+        scrollTrigger: {
+          trigger: '.hero',
+          start: 'top top',
+          end: 'bottom 40%',
+          scrub: true
+        }
+      });
+    }
+  });
+})();

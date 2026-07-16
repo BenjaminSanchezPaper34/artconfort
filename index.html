@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ===== SEO ===== -->
+  <title>Art &amp; Confort | Sellerie auto, moto, nautique &amp; ameublement – Bassin de Thau (Hérault)</title>
+  <meta name="description" content="Art & Confort, artisan sellier-garnisseur entre Béziers et Montpellier (Hérault). Réfection et création sur mesure : sièges auto & moto, sellerie nautique, camping-car, fauteuils, canapés, coussins et ameublement. Travail soigné, finitions haut de gamme.">
+  <meta name="author" content="Art & Confort">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://sellerie-herault.fr/">
+
+  <!-- Open Graph / réseaux sociaux -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Art & Confort">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Art & Confort | Votre sellerie autour du bassin de Thau">
+  <meta property="og:description" content="Réfection et création sur mesure : sellerie automobile, moto, nautique et ameublement. Artisan sellier-garnisseur dans l'Hérault (34).">
+  <meta property="og:url" content="https://sellerie-herault.fr/">
+  <meta property="og:image" content="https://sellerie-herault.fr/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Icônes -->
+  <link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+  <link rel="icon" href="/assets/img/logo-ac.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+
+  <!-- Données structurées : entreprise locale -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "@id": "https://sellerie-herault.fr/#business",
+    "name": "Art & Confort",
+    "description": "Artisan sellier-garnisseur : réfection et création sur mesure de sellerie automobile, moto, nautique, camping-car et ameublement (sièges, banquettes, fauteuils, canapés, coussins).",
+    "url": "https://sellerie-herault.fr/",
+    "telephone": "+33652851772",
+    "email": "jdm.artisanat@gmail.com",
+    "image": "https://sellerie-herault.fr/assets/img/og-image.jpg",
+    "logo": "https://sellerie-herault.fr/assets/img/logo-ac.png",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "185 route de Campagnan",
+      "addressLocality": "Paulhan",
+      "postalCode": "34320",
+      "addressRegion": "Hérault",
+      "addressCountry": "FR"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 43.5321, "longitude": 3.4571 },
+    "areaServed": ["Mèze", "Bassin de Thau", "Hérault", "Montpellier", "Béziers", "Sète", "Pézenas", "Clermont-l'Hérault"],
+    "priceRange": "€€",
+    "knowsAbout": ["sellerie automobile", "sellerie nautique", "sellerie moto", "ameublement", "réfection de sièges", "coussins sur mesure", "camping-car"]
+  }
+  </script>
+
+  <!-- Polices Outfit auto-hébergées : preload de la graisse la plus utilisée -->
+  <link rel="preload" href="/assets/fonts/outfit-light-webfont.woff" as="font" type="font/woff" crossorigin>
+
+  <link rel="stylesheet" href="/assets/css/style.css">
+
+  <!-- GSAP + ScrollTrigger + Lenis (defer : n'impactent pas le rendu initial) -->
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script defer src="/assets/js/main.js"></script>
+</head>
+<body>
+
+  <!-- Titre principal (lecteurs d'écran + SEO ; le visuel est porté par le logo) -->
+  <h1 class="sr-only">Art &amp; Confort – Sellerie automobile, moto, nautique et ameublement sur mesure autour du bassin de Thau, Hérault</h1>
+
+  <!-- ============ HERO : vidéo plein écran + logo flottant ============ -->
+  <header class="hero" id="accueil">
+    <video class="hero__video" id="hero-video" autoplay loop muted playsinline poster="/assets/video/poster.webp" aria-hidden="true"></video>
+    <script>
+      /* L'attribut media des <source> vidéo étant ignoré par les navigateurs,
+         on choisit ici la vidéo (mobile ou desktop) avant tout téléchargement. */
+      (function () {
+        var v = document.getElementById('hero-video');
+        var isMobile = window.innerWidth > 0 && window.innerWidth < 768;
+        var base = isMobile ? '/assets/video/mobilesd-ac' : '/assets/video/videosd-ac';
+        [['webm', 'video/webm'], ['mp4', 'video/mp4']].forEach(function (t) {
+          var s = document.createElement('source');
+          s.src = base + '.' + t[0];
+          s.type = t[1];
+          v.appendChild(s);
+        });
+      })();
+    </script>
+    <div class="hero__overlay"></div>
+
+    <img class="hero__logo float" src="/assets/img/logo-ac.svg" width="268" height="268"
+         alt="Logo Art & Confort, sellerie">
+
+    <p class="hero__tagline">Sur Mesure&nbsp; <span aria-hidden="true">I</span>&nbsp; Création&nbsp; <span aria-hidden="true">I</span>&nbsp; Réfection</p>
+  </header>
+
+  <main>
+    <!-- ============ INTRO ============ -->
+    <section class="section intro" aria-label="Présentation">
+      <div class="container">
+        <div class="card intro__card reveal">
+          <p>Situés entre Béziers et Montpellier, nous mettons à votre disposition notre savoir-faire dans la rénovation de votre sellerie (autos, motos et nautique), ainsi que celle de votre mobilier (ameublement).</p>
+          <p>Nous restaurons tous types de sièges, banquettes, fauteuils &amp; canapés à l'identique ou selon vos envies.</p>
+          <p>Particuliers, professionnels ou collectivités, nous étudions ensemble vos différents projets en vous apportant un travail soigné et des matières adaptées à vos besoins.</p>
+          <p>Tissus résistants aux U.V, au chlore, à l'eau de mer, aux produits désinfectants, aux tâches, aux griffures de chats...&nbsp; Normes M1-M2.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AVIS CLIENTS (widget Elfsight) ============ -->
+    <section class="section avis reveal" aria-label="Avis clients">
+      <div class="container">
+        <script src="https://static.elfsight.com/platform/platform.js" data-use-service-core defer></script>
+        <div class="elfsight-app-c9ab47ea-5958-436e-b649-11d5ffe002f4" data-elfsight-app-lazy></div>
+      </div>
+    </section>
+
+    <!-- ============ GALERIE PRINCIPALE : diaporama automatique ============ -->
+    <section class="section galerie reveal" aria-label="Galerie de réalisations">
+      <div class="container">
+        <div class="slideshow slideshow--wide" data-slideshow data-autoplay="3000">
+          <div class="slideshow__track">
+            <figure class="slideshow__slide is-active">
+              <img src="/assets/img/hero-1-1600.webp" srcset="/assets/img/hero-1-800.webp 800w, /assets/img/hero-1-1600.webp 1600w" sizes="(max-width: 1000px) 94vw, 920px" width="1280" height="590" alt="Banquette de bateau refaite sur mesure – sellerie nautique Art & Confort" fetchpriority="low">
+            </figure>
+            <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/hero-2-1600.webp" srcset="/assets/img/hero-2-800.webp 800w, /assets/img/hero-2-1600.webp 1600w" sizes="(max-width: 1000px) 94vw, 920px" alt="Sellerie intérieure de véhicule restaurée à l'identique"></figure>
+            <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/hero-3-1600.webp" srcset="/assets/img/hero-3-800.webp 800w, /assets/img/hero-3-1600.webp 1600w" sizes="(max-width: 1000px) 94vw, 920px" alt="Coussins d'extérieur sur mesure en tissus techniques"></figure>
+            <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/hero-4-1600.webp" srcset="/assets/img/hero-4-800.webp 800w, /assets/img/hero-4-1600.webp 1600w" sizes="(max-width: 1000px) 94vw, 920px" alt="Sièges automobiles retapissés – cuir et tissu"></figure>
+            <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/hero-5-1600.webp" srcset="/assets/img/hero-5-800.webp 800w, /assets/img/hero-5-1600.webp 1600w" sizes="(max-width: 1000px) 94vw, 920px" alt="Réfection complète d'une sellerie de bateau"></figure>
+            <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/hero-6-1600.webp" srcset="/assets/img/hero-6-800.webp 800w, /assets/img/hero-6-1600.webp 1600w" sizes="(max-width: 1000px) 94vw, 920px" alt="Fauteuil ancien restauré par notre atelier de sellerie"></figure>
+            <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/hero-7-1600.webp" srcset="/assets/img/hero-7-800.webp 800w, /assets/img/hero-7-1600.webp 1600w" sizes="(max-width: 1000px) 94vw, 920px" alt="Bains de soleil et coussinage nautique sur mesure"></figure>
+            <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/hero-8-1600.webp" srcset="/assets/img/hero-8-800.webp 800w, /assets/img/hero-8-1600.webp 1600w" sizes="(max-width: 1000px) 94vw, 920px" alt="Selle de moto refaite sur mesure – Art & Confort Hérault"></figure>
+          </div>
+          <button class="slideshow__btn slideshow__btn--prev" type="button" aria-label="Image précédente">&lt;</button>
+          <button class="slideshow__btn slideshow__btn--next" type="button" aria-label="Image suivante">&gt;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES : Ameublement / Sellerie générale ============ -->
+    <section class="section services" aria-label="Nos services">
+      <div class="container services__grid">
+
+        <article class="service reveal">
+          <div class="card service__card">
+            <h2>Ameublement</h2>
+            <p>Le travail de sellerie permet la réfection et remise en état de pièces anciennes telles que les sièges, canapés, banquettes, têtes de lit, coussins, housses sur-mesures...</p>
+            <p>Elle permet également de concevoir des pièces sur mesure pour les besoin de créateurs, d'architectes d'intérieur et métiers du design.</p>
+          </div>
+          <div class="slideshow slideshow--card" data-slideshow>
+            <div class="slideshow__track">
+              <figure class="slideshow__slide is-active"><img loading="lazy" src="/assets/img/ameublement-1-800.webp" srcset="/assets/img/ameublement-1-800.webp 800w, /assets/img/ameublement-1-1600.webp 1600w" sizes="(max-width: 767px) 94vw, 424px" alt="Fauteuil retapissé – ameublement sur mesure"></figure>
+              <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/ameublement-2-800.webp" srcset="/assets/img/ameublement-2-800.webp 800w, /assets/img/ameublement-2-1600.webp 1600w" sizes="(max-width: 767px) 94vw, 424px" alt="Coussins et housses sur mesure pour mobilier"></figure>
+              <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/ameublement-3-800.webp" srcset="/assets/img/ameublement-3-800.webp 800w, /assets/img/ameublement-3-1600.webp 1600w" sizes="(max-width: 767px) 94vw, 424px" alt="Banquette d'intérieur restaurée par notre atelier"></figure>
+              <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/ameublement-4-800.webp" srcset="/assets/img/ameublement-4-800.webp 800w, /assets/img/ameublement-4-1600.webp 1600w" sizes="(max-width: 767px) 94vw, 424px" alt="Tête de lit sur mesure – création d'ameublement"></figure>
+            </div>
+            <button class="slideshow__btn slideshow__btn--prev" type="button" aria-label="Image précédente">&lt;</button>
+            <button class="slideshow__btn slideshow__btn--next" type="button" aria-label="Image suivante">&gt;</button>
+          </div>
+        </article>
+
+        <article class="service reveal">
+          <div class="card service__card">
+            <h2>Sellerie générale</h2>
+            <p>Nous sommes en mesure de restaurer la&nbsp; sellerie d'origine de votre véhicule ou d'effectuer les changements de votre choix.</p>
+            <p>Mais aussi les pavillons, planche de bord, portières, selles de motos sur mesure, sièges, bains de soleil, housses et coussinage...</p>
+            <p>Nous saurons respecter les matériaux mais aussi les techniques de conception de pièces de collections ou tout simplement qui vous tiennent à cœur.</p>
+          </div>
+          <div class="slideshow slideshow--card" data-slideshow>
+            <div class="slideshow__track">
+              <figure class="slideshow__slide is-active"><img loading="lazy" src="/assets/img/sellerie-1-800.webp" srcset="/assets/img/sellerie-1-800.webp 800w, /assets/img/sellerie-1-1600.webp 1600w" sizes="(max-width: 767px) 94vw, 424px" alt="Siège automobile ancien restauré – sellerie générale"></figure>
+              <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/sellerie-2-800.webp" srcset="/assets/img/sellerie-2-800.webp 800w, /assets/img/sellerie-2-1600.webp 1600w" sizes="(max-width: 767px) 94vw, 424px" alt="Intérieur de voiture de collection retapissé"></figure>
+              <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/sellerie-3-800.webp" srcset="/assets/img/sellerie-3-800.webp 800w, /assets/img/sellerie-3-1600.webp 1600w" sizes="(max-width: 767px) 94vw, 424px" alt="Selle de moto sur mesure réalisée en atelier"></figure>
+              <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/sellerie-4-800.webp" srcset="/assets/img/sellerie-4-800.webp 800w, /assets/img/sellerie-4-1600.webp 1600w" sizes="(max-width: 767px) 94vw, 424px" alt="Banquette de bateau refaite – sellerie nautique"></figure>
+              <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/sellerie-5-800.webp" srcset="/assets/img/sellerie-5-800.webp 800w, /assets/img/sellerie-5-1600.webp 1600w" sizes="(max-width: 767px) 94vw, 424px" alt="Pavillon et garnitures de portières restaurés"></figure>
+              <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/sellerie-6-800.webp" srcset="/assets/img/sellerie-6-800.webp 800w, /assets/img/sellerie-6-1600.webp 1600w" sizes="(max-width: 767px) 94vw, 424px" alt="Sièges de véhicule utilitaire réparés et recouverts"></figure>
+              <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/sellerie-7-800.webp" srcset="/assets/img/sellerie-7-800.webp 800w, /assets/img/sellerie-7-1600.webp 1600w" sizes="(max-width: 767px) 94vw, 424px" alt="Coussinage extérieur en tissu marine anti-UV"></figure>
+              <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/sellerie-8-800.webp" srcset="/assets/img/sellerie-8-800.webp 800w, /assets/img/sellerie-8-1600.webp 1600w" sizes="(max-width: 767px) 94vw, 424px" alt="Réfection de sellerie camping-car sur mesure"></figure>
+              <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/sellerie-9-800.webp" srcset="/assets/img/sellerie-9-800.webp 800w, /assets/img/sellerie-9-1600.webp 1600w" sizes="(max-width: 767px) 94vw, 424px" alt="Bain de soleil nautique recouvert de skaï blanc"></figure>
+              <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/sellerie-10-800.webp" srcset="/assets/img/sellerie-10-800.webp 800w, /assets/img/sellerie-10-1600.webp 1600w" sizes="(max-width: 767px) 94vw, 424px" alt="Habillage intérieur complet d'un véhicule ancien"></figure>
+            </div>
+            <button class="slideshow__btn slideshow__btn--prev" type="button" aria-label="Image précédente">&lt;</button>
+            <button class="slideshow__btn slideshow__btn--next" type="button" aria-label="Image suivante">&gt;</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ BANDEAU : l'art du sur mesure ============ -->
+    <section class="section savoir-faire" aria-label="Notre savoir-faire">
+      <div class="savoir-faire__gradient"></div>
+      <div class="container">
+        <div class="savoir-faire__texte reveal">
+          <p>Art &amp; Confort c'est un travail de sellerie dans le respect des matériaux et l'exactitude des gestes dans les domaines qui l'exigent tels que l'aéronautique, l'automobile, la moto, le nautique et le transport.</p>
+          <p>L'univers du sur-mesure est infini, nous répondrons à vos demandes créatives pour tous vos projets de sellerie.</p>
+        </div>
+        <h2 class="savoir-faire__titre reveal">l'art du sur mesure</h2>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" aria-label="Contact">
+      <div class="container">
+        <h2 class="contact__titre reveal">contactez-nous<br><span>pour parler de vos projets</span></h2>
+
+        <a class="contact__tel reveal" href="tel:+33652851772">06 52 85 17 72</a>
+
+        <address class="contact__coords reveal">
+          <a class="contact__adresse" href="https://maps.apple.com/?q=185%20route%20de%20Campagnan%2034320%20Paulhan" target="_blank" rel="noopener">
+            185 route de Campagnan<br><strong>34320 Paulhan</strong>
+          </a>
+          <a class="contact__email" href="mailto:jdm.artisanat@gmail.com">jdm.artisanat@gmail.com</a>
+        </address>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <span class="footer__credit">Réalisé par
+        <a href="https://paper34.fr" target="_blank" rel="noopener" aria-label="Paper34 – studio web">
+          <img src="/assets/img/logoblanc-paper34.svg" width="64" height="12" alt="Paper34" loading="lazy">
+        </a>
+      </span>
+      <span class="footer__copyright">A&amp;C © <span id="annee">2026</span> Tous droits réservés</span>
+    </div>
+  </footer>
+
+</body>
+</html>
