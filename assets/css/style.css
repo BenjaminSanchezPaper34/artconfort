@@ -4,32 +4,15 @@
    police Outfit, texte blanc justifié.
    ========================================================================== */
 
-/* ---------- Polices Outfit (auto-hébergées) ---------- */
+/* ---------- Police Outfit (variable, auto-hébergée) ----------
+   Un seul fichier woff2 couvre toutes les graisses (100 à 900) et
+   tout le latin étendu (accents français, œ, €…). Les anciens woff
+   exportés par Muse étaient incomplets : les caractères accentués
+   basculaient sur une police de secours. */
 @font-face {
   font-family: 'Outfit';
-  src: url('/assets/fonts/outfit-light-webfont.woff') format('woff');
-  font-weight: 300;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Outfit';
-  src: url('/assets/fonts/outfit-regular-webfont.woff') format('woff');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Outfit';
-  src: url('/assets/fonts/outfit-bold-webfont.woff') format('woff');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Outfit';
-  src: url('/assets/fonts/outfit-black-webfont.woff') format('woff');
-  font-weight: 900;
+  src: url('/assets/fonts/outfit-variable.woff2') format('woff2');
+  font-weight: 100 900;
   font-style: normal;
   font-display: swap;
 }
@@ -282,12 +265,14 @@ img { max-width: 100%; display: block; }
   pointer-events: none;
 }
 
-.savoir-faire__texte { position: relative; }
+.savoir-faire__texte {
+  position: relative;
+  margin-top: 44px;
+}
 .savoir-faire__texte p + p { margin-top: 0; }
 
 .savoir-faire__titre {
   position: relative;
-  margin-top: 44px;
   text-transform: uppercase;
   font-weight: 300;
   font-size: clamp(18px, 2.4vw, 22px);
