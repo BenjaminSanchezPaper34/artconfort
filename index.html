@@ -109,7 +109,7 @@
   <!-- Police Outfit variable auto-hébergée (toutes graisses, latin complet) -->
   <link rel="preload" href="/assets/fonts/outfit-variable.woff2" as="font" type="font/woff2" crossorigin>
 
-  <link rel="stylesheet" href="/assets/css/style.css?v=5">
+  <link rel="stylesheet" href="/assets/css/style.css?v=6">
 
   <!-- GSAP + ScrollTrigger + Lenis (defer : n'impactent pas le rendu initial) -->
   <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
@@ -118,6 +118,18 @@
   <script defer src="/assets/js/main.js?v=2"></script>
 </head>
 <body>
+
+  <!-- Bibliothèque de pictos (SVG inline : aucune requête réseau) -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="i-auto" viewBox="0 0 24 24"><path d="M19 17h2v-4l-2.1-.5-2.4-3.7a2 2 0 0 0-1.7-.8H8.2a2 2 0 0 0-1.8 1L4.5 12 3 12.5V17h2"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/><path d="M9.5 17h5"/><path d="M5.5 12h13"/></symbol>
+    <symbol id="i-moto" viewBox="0 0 24 24"><circle cx="5.5" cy="17" r="3"/><circle cx="18.5" cy="17" r="3"/><path d="M5.5 17 9 10.5h4l3 6.5"/><path d="M13 10.5 11.5 7.5H9"/><path d="M13.5 7.5h2.5l2 4.5"/></symbol>
+    <symbol id="i-camping" viewBox="0 0 24 24"><path d="M17 18V8a3 3 0 0 0-3-3H4a2 2 0 0 0-2 2v10a1 1 0 0 0 1 1h2"/><circle cx="7.5" cy="18" r="2"/><path d="M9.5 18H22v-2"/><rect x="5" y="8" width="4" height="3" rx="0.5"/></symbol>
+    <symbol id="i-fauteuil" viewBox="0 0 24 24"><path d="M19 9V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v3"/><path d="M3 16a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v2H7v-2a2 2 0 0 0-4 0Z"/><path d="M5 18v2M19 18v2"/></symbol>
+    <symbol id="i-couture" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.6"/><circle cx="6" cy="18" r="2.6"/><path d="M8.1 8.1 20 20"/><path d="M20 4 8.1 15.9"/></symbol>
+    <symbol id="i-question" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 0 1 5 .3c0 1.7-2.5 2.2-2.5 3.7"/><path d="M12 16.8h.01"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+  </svg>
 
   <!-- Titre principal (lecteurs d'écran + SEO ; le visuel est porté par le logo) -->
   <h1 class="sr-only">Art &amp; Confort – Sellerie automobile, moto, camping-car, caravane et ameublement sur mesure autour du bassin de Thau, Hérault</h1>
@@ -197,7 +209,7 @@
 
         <article class="service reveal">
           <div class="card service__card">
-            <h2>Ameublement</h2>
+            <h2><svg class="icone" aria-hidden="true"><use href="#i-fauteuil"/></svg>Ameublement</h2>
             <p>Le travail de sellerie permet la réfection et remise en état de pièces anciennes telles que les sièges, canapés, banquettes, têtes de lit, coussins, housses sur-mesures...</p>
             <p>Elle permet également de concevoir des pièces sur mesure pour les besoin de créateurs, d'architectes d'intérieur et métiers du design.</p>
           </div>
@@ -215,7 +227,7 @@
 
         <article class="service reveal">
           <div class="card service__card">
-            <h2>Sellerie générale</h2>
+            <h2><svg class="icone" aria-hidden="true"><use href="#i-couture"/></svg>Sellerie générale</h2>
             <p>Nous sommes en mesure de restaurer la&nbsp; sellerie d'origine de votre véhicule ou d'effectuer les changements de votre choix.</p>
             <p>Mais aussi les pavillons, planche de bord, portières, selles de motos sur mesure, sièges, housses et coussinage...</p>
             <p>Nous saurons respecter les matériaux mais aussi les techniques de conception de pièces de collections ou tout simplement qui vous tiennent à cœur.</p>
@@ -264,25 +276,25 @@
 
         <ul class="local__services reveal">
           <li>
-            <h3>Sellerie automobile</h3>
+            <h3><svg class="icone" aria-hidden="true"><use href="#i-auto"/></svg>Sellerie automobile</h3>
             <p>Sièges, pavillons, planches de bord et portières — voitures anciennes et de collection.</p>
           </li>
           <li>
-            <h3>Selles de moto sur mesure</h3>
+            <h3><svg class="icone" aria-hidden="true"><use href="#i-moto"/></svg>Selles de moto sur mesure</h3>
             <p>Mousse retaillée, habillage cuir ou simili, surpiqûres et capitonnage.</p>
           </li>
           <li>
-            <h3>Camping-car &amp; caravane</h3>
+            <h3><svg class="icone" aria-hidden="true"><use href="#i-camping"/></svg>Camping-car &amp; caravane</h3>
             <p>Banquettes, coussins et assises refaits dans des tissus techniques résistants.</p>
           </li>
           <li>
-            <h3>Ameublement</h3>
+            <h3><svg class="icone" aria-hidden="true"><use href="#i-fauteuil"/></svg>Ameublement</h3>
             <p>Fauteuils, canapés, têtes de lit, coussins et housses sur mesure.</p>
           </li>
         </ul>
 
         <div class="card local__faq reveal">
-          <h3>Questions fréquentes</h3>
+          <h3><svg class="icone" aria-hidden="true"><use href="#i-question"/></svg>Questions fréquentes</h3>
           <details>
             <summary>Où se trouve l'atelier de sellerie&nbsp;?</summary>
             <p>Au 185 route de Campagnan à Paulhan (34320), dans l'Hérault — à environ 30&nbsp;minutes de Montpellier et de Béziers, 15&nbsp;minutes de Pézenas et de Clermont-l'Hérault, avec un accès rapide par l'A75 et l'A9.</p>
@@ -316,9 +328,9 @@
 
         <address class="contact__coords reveal">
           <a class="contact__adresse" href="https://maps.apple.com/?q=185%20route%20de%20Campagnan%2034320%20Paulhan" target="_blank" rel="noopener">
-            185 route de Campagnan<br><strong>34320 Paulhan</strong>
+            <svg class="icone" aria-hidden="true"><use href="#i-pin"/></svg>185 route de Campagnan<br><strong>34320 Paulhan</strong>
           </a>
-          <a class="contact__email" href="mailto:jdm.artisanat@gmail.com">jdm.artisanat@gmail.com</a>
+          <a class="contact__email" href="mailto:jdm.artisanat@gmail.com"><svg class="icone" aria-hidden="true"><use href="#i-mail"/></svg>jdm.artisanat@gmail.com</a>
         </address>
       </div>
     </section>
