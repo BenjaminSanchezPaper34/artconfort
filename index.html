@@ -50,16 +50,66 @@
       "addressCountry": "FR"
     },
     "geo": { "@type": "GeoCoordinates", "latitude": 43.5321, "longitude": 3.4571 },
-    "areaServed": ["Mèze", "Bassin de Thau", "Hérault", "Montpellier", "Béziers", "Sète", "Pézenas", "Clermont-l'Hérault"],
+    "areaServed": ["Mèze", "Bassin de Thau", "Hérault", "Montpellier", "Béziers", "Sète", "Agde", "Pézenas", "Clermont-l'Hérault", "Lodève", "Gignac", "Occitanie"],
+    "serviceArea": {
+      "@type": "GeoCircle",
+      "geoMidpoint": { "@type": "GeoCoordinates", "latitude": 43.5321, "longitude": 3.4571 },
+      "geoRadius": 100000
+    },
     "priceRange": "€€",
-    "knowsAbout": ["sellerie automobile", "sellerie moto", "sellerie camping-car", "sellerie caravane", "ameublement", "réfection de sièges", "coussins sur mesure"]
+    "knowsAbout": ["sellerie automobile", "sellerie moto", "sellerie camping-car", "sellerie caravane", "ameublement", "réfection de sièges", "coussins sur mesure"],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Prestations de sellerie",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sellerie automobile", "description": "Réfection de sièges auto, voitures anciennes et de collection : assises, pavillons, planches de bord, portières, à l'identique ou personnalisé." } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Selles de moto sur mesure", "description": "Création et réfection de selles de moto : mousse retaillée, habillage cuir ou simili, surpiqûres et capitonnage." } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sellerie camping-car et caravane", "description": "Banquettes, coussins et assises de camping-car et caravane refaits sur mesure, tissus techniques résistants." } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ameublement", "description": "Réfection de fauteuils, canapés, banquettes, têtes de lit, coussins et housses sur mesure, pièces anciennes ou créations." } }
+      ]
+    }
+  }
+  </script>
+
+  <!-- Données structurées : FAQ (miroir de la section Questions fréquentes) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Où se trouve l'atelier de sellerie ?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Au 185 route de Campagnan à Paulhan (34320), dans l'Hérault — à environ 30 minutes de Montpellier et de Béziers, 15 minutes de Pézenas et de Clermont-l'Hérault, avec un accès rapide par l'A75 et l'A9." }
+      },
+      {
+        "@type": "Question",
+        "name": "Quels types de sellerie réalisez-vous ?",
+        "acceptedAnswer": { "@type": "Answer", "text": "La sellerie automobile (sièges, pavillons, planches de bord, portières), les selles de moto sur mesure, les banquettes et coussins de camping-car et caravane, ainsi que tout l'ameublement : fauteuils, canapés, banquettes, têtes de lit, coussins et housses." }
+      },
+      {
+        "@type": "Question",
+        "name": "Travaillez-vous sur les voitures anciennes et de collection ?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Oui. Nous restaurons la sellerie d'origine de votre véhicule en respectant les matériaux et les techniques de conception des pièces de collection, ou nous réalisons les changements de votre choix." }
+      },
+      {
+        "@type": "Question",
+        "name": "Quels tissus et matières utilisez-vous ?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Des tissus et similis adaptés à chaque usage : résistants aux U.V, au chlore, aux produits désinfectants, aux tâches et aux griffures de chats, conformes aux normes M1-M2 pour les professionnels et collectivités." }
+      },
+      {
+        "@type": "Question",
+        "name": "Comment obtenir un devis ?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Appelez le 06 52 85 17 72 ou écrivez à jdm.artisanat@gmail.com en décrivant votre projet, idéalement avec quelques photos. Particuliers, professionnels ou collectivités : nous étudions ensemble votre projet et les matières adaptées à vos besoins." }
+      }
+    ]
   }
   </script>
 
   <!-- Police Outfit variable auto-hébergée (toutes graisses, latin complet) -->
   <link rel="preload" href="/assets/fonts/outfit-variable.woff2" as="font" type="font/woff2" crossorigin>
 
-  <link rel="stylesheet" href="/assets/css/style.css?v=3">
+  <link rel="stylesheet" href="/assets/css/style.css?v=4">
 
   <!-- GSAP + ScrollTrigger + Lenis (defer : n'impactent pas le rendu initial) -->
   <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
@@ -199,6 +249,61 @@
         <div class="savoir-faire__texte reveal">
           <p>Art &amp; Confort c'est un travail de sellerie dans le respect des matériaux et l'exactitude des gestes dans les domaines qui l'exigent tels que l'aéronautique, l'automobile, la moto et le transport.</p>
           <p>L'univers du sur-mesure est infini, nous répondrons à vos demandes créatives pour tous vos projets de sellerie.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SEO LOCAL : sellier dans l'Hérault + FAQ ============ -->
+    <section class="section local" id="herault" aria-label="Votre sellier dans l'Hérault">
+      <div class="container">
+        <h2 class="local__titre reveal">votre sellier garnisseur dans l'hérault</h2>
+
+        <div class="card local__card reveal">
+          <p>L'atelier Art &amp; Confort est installé à <strong>Paulhan</strong>, au cœur de l'Hérault, à quelques minutes de l'autoroute A75 entre Clermont-l'Hérault et Pézenas. Idéalement placé entre <strong>Montpellier et Béziers</strong>, il est facilement accessible depuis tout le département : Sète, Agde, Mèze et le bassin de Thau, Lodève, Gignac ou encore la vallée de l'Hérault.</p>
+          <p>La sellerie artisanale est un savoir-faire devenu rare : nos clients viennent de tout l'Hérault et des départements voisins — Gard, Aude, Aveyron — pour confier la réfection de leurs <strong>sièges de voiture ancienne ou de collection</strong>, leurs <strong>selles de moto</strong>, leurs <strong>banquettes de camping-car</strong> ou leurs <strong>fauteuils et canapés</strong>. Le déplacement vaut le travail soigné.</p>
+        </div>
+
+        <ul class="local__services reveal">
+          <li>
+            <h3>Sellerie automobile</h3>
+            <p>Réfection de sièges auto, voitures anciennes et de collection : assises, pavillons, planches de bord, portières. À l'identique ou selon vos envies.</p>
+          </li>
+          <li>
+            <h3>Selles de moto sur mesure</h3>
+            <p>Mousse retaillée pour votre confort, habillage cuir ou simili, surpiqûres, capitonnage : une selle unique, adaptée à votre moto et à votre position de conduite.</p>
+          </li>
+          <li>
+            <h3>Camping-car &amp; caravane</h3>
+            <p>Banquettes, coussins de cabine et assises refaits sur mesure dans des tissus techniques résistants, pour repartir en voyage comme à neuf.</p>
+          </li>
+          <li>
+            <h3>Ameublement</h3>
+            <p>Fauteuils, canapés, banquettes, têtes de lit, coussins et housses sur mesure : remise en état de pièces anciennes ou créations pour votre intérieur.</p>
+          </li>
+        </ul>
+
+        <div class="card local__faq reveal">
+          <h3>Questions fréquentes</h3>
+          <details>
+            <summary>Où se trouve l'atelier de sellerie&nbsp;?</summary>
+            <p>Au 185 route de Campagnan à Paulhan (34320), dans l'Hérault — à environ 30&nbsp;minutes de Montpellier et de Béziers, 15&nbsp;minutes de Pézenas et de Clermont-l'Hérault, avec un accès rapide par l'A75 et l'A9.</p>
+          </details>
+          <details>
+            <summary>Quels types de sellerie réalisez-vous&nbsp;?</summary>
+            <p>La sellerie automobile (sièges, pavillons, planches de bord, portières), les selles de moto sur mesure, les banquettes et coussins de camping-car et caravane, ainsi que tout l'ameublement : fauteuils, canapés, banquettes, têtes de lit, coussins et housses.</p>
+          </details>
+          <details>
+            <summary>Travaillez-vous sur les voitures anciennes et de collection&nbsp;?</summary>
+            <p>Oui. Nous restaurons la sellerie d'origine de votre véhicule en respectant les matériaux et les techniques de conception des pièces de collection, ou nous réalisons les changements de votre choix.</p>
+          </details>
+          <details>
+            <summary>Quels tissus et matières utilisez-vous&nbsp;?</summary>
+            <p>Des tissus et similis adaptés à chaque usage : résistants aux U.V, au chlore, aux produits désinfectants, aux tâches et aux griffures de chats, conformes aux normes M1-M2 pour les professionnels et collectivités.</p>
+          </details>
+          <details>
+            <summary>Comment obtenir un devis&nbsp;?</summary>
+            <p>Appelez-nous au <a href="tel:+33652851772">06&nbsp;52&nbsp;85&nbsp;17&nbsp;72</a> ou écrivez à <a href="mailto:jdm.artisanat@gmail.com">jdm.artisanat@gmail.com</a> en décrivant votre projet, idéalement avec quelques photos. Particuliers, professionnels ou collectivités : nous étudions ensemble votre projet et les matières adaptées à vos besoins.</p>
+          </details>
         </div>
       </div>
     </section>

@@ -280,6 +280,109 @@ img { max-width: 100%; display: block; }
 }
 
 /* ==========================================================================
+   SEO LOCAL — sellier dans l'Hérault + FAQ
+   ========================================================================== */
+.local { margin-top: 90px; }
+
+.local__titre {
+  text-transform: uppercase;
+  font-weight: 300;
+  font-size: clamp(18px, 2.4vw, 22px);
+  letter-spacing: 0.02em;
+  margin-bottom: 39px;
+}
+
+.local__card {
+  padding: 42px;
+  text-align: justify;
+}
+.local__card p + p { margin-top: 23px; }
+.local__card strong { font-weight: 700; }
+
+/* Quatre prestations en grille */
+.local__services {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.local__services li {
+  background-color: var(--carte);
+  border-radius: var(--radius);
+  padding: 28px 30px;
+  text-align: justify;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.local__services li:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+}
+
+.local__services h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.local__services p { font-size: 16px; }
+
+/* FAQ dépliable */
+.local__faq {
+  margin-top: 24px;
+  padding: 36px 42px 20px;
+}
+
+.local__faq h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.local__faq details {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.local__faq details:last-child { border-bottom: 0; }
+
+.local__faq summary {
+  cursor: pointer;
+  padding: 16px 28px 16px 0;
+  font-weight: 400;
+  font-size: 18px;
+  list-style: none;
+  position: relative;
+  transition: opacity 0.3s ease;
+}
+.local__faq summary::-webkit-details-marker { display: none; }
+.local__faq summary:hover { opacity: 0.8; }
+
+/* Indicateur + / − */
+.local__faq summary::after {
+  content: '+';
+  position: absolute;
+  right: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-weight: 300;
+  font-size: 24px;
+  line-height: 1;
+}
+.local__faq details[open] summary::after { content: '−'; }
+
+.local__faq details p {
+  padding-bottom: 18px;
+  text-align: justify;
+  font-size: 16px;
+}
+
+.local__faq details a {
+  color: var(--blanc);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ==========================================================================
    CONTACT
    ========================================================================== */
 .contact {
@@ -404,6 +507,13 @@ img { max-width: 100%; display: block; }
   .slideshow--wide { aspect-ratio: 4 / 3; }
 
   .savoir-faire { margin-top: 64px; padding-block: 40px 36px; }
+
+  .local { margin-top: 64px; }
+  .local__card { padding: 28px 22px; }
+  .local__card p + p { margin-top: 18px; }
+  .local__services { grid-template-columns: 1fr; gap: 16px; }
+  .local__services li { padding: 24px 22px; }
+  .local__faq { padding: 26px 22px 12px; }
 
   .contact__tel { font-size: 20px; }
 }
