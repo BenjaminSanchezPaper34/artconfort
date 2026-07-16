@@ -77,6 +77,49 @@
   });
 
   /* ==========================================================
+     FAQ — ouverture/fermeture animée des <details>
+     Le contenu glisse en fondu (Web Animations API) au lieu
+     d'apparaître brutalement. Sans JS ou en motion réduite,
+     le comportement natif instantané est conservé.
+     ========================================================== */
+  document.querySelectorAll('.local__faq details').forEach(function (d) {
+    var summary = d.querySelector('summary');
+    var contenu = d.querySelector('p');
+    if (!summary || !contenu || reduceMotion || !contenu.animate) return;
+
+    summary.addEventListener('click', function (e) {
+      e.preventDefault();
+
+      /* Un clic pendant une animation l'annule et repart de l'état stable */
+      contenu.getAnimations().forEach(function (a) { a.cancel(); });
+
+      if (d.open) {
+        /* Fermeture : on replie puis on ferme réellement */
+        var h = contenu.offsetHeight;
+        contenu.style.overflow = 'hidden';
+        contenu.animate(
+          [{ height: h + 'px', opacity: 1 }, { height: '0px', opacity: 0 }],
+          { duration: 260, easing: 'ease' }
+        ).onfinish = function () {
+          d.open = false;
+          contenu.style.overflow = '';
+        };
+      } else {
+        /* Ouverture : on ouvre puis on déplie depuis zéro */
+        d.open = true;
+        var h = contenu.offsetHeight;
+        contenu.style.overflow = 'hidden';
+        contenu.animate(
+          [{ height: '0px', opacity: 0 }, { height: h + 'px', opacity: 1 }],
+          { duration: 320, easing: 'ease' }
+        ).onfinish = function () {
+          contenu.style.overflow = '';
+        };
+      }
+    });
+  });
+
+  /* ==========================================================
      SMOOTH SCROLL + ANIMATIONS AU SCROLL
      Lenis pour l'inertie, GSAP/ScrollTrigger pour les reveals.
      Sans les librairies (CDN indisponible), le site reste
