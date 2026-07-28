@@ -3,6 +3,12 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/",
+      "has": [{ "type": "host", "value": "www.sellerie-herault.fr" }],
+      "destination": "https://sellerie-herault.fr/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [{ "type": "host", "value": "www.sellerie-herault.fr" }],
       "destination": "https://sellerie-herault.fr/:path*",
