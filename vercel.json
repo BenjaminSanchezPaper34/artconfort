@@ -1,6 +1,21 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.sellerie-herault.fr" }],
+      "destination": "https://sellerie-herault.fr/:path*",
+      "permanent": true
+    },
+    { "source": "/phone", "destination": "/", "permanent": true },
+    { "source": "/phone/:path*", "destination": "/", "permanent": true },
+    { "source": "/assets/videosd-ac.mp4", "destination": "/assets/video/videosd-ac.mp4", "permanent": true },
+    { "source": "/assets/videosd-ac.webm", "destination": "/assets/video/videosd-ac.webm", "permanent": true },
+    { "source": "/assets/mobilesd-ac.mp4", "destination": "/assets/video/mobilesd-ac.mp4", "permanent": true },
+    { "source": "/assets/mobilesd-ac.webm", "destination": "/assets/video/mobilesd-ac.webm", "permanent": true },
+    { "source": "/assets/videosd-ac.jpg", "destination": "/assets/video/poster.jpg", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/assets/(img|video|fonts)/(.*)",
