@@ -28,11 +28,27 @@
     var delay = parseInt(root.getAttribute('data-autoplay'), 10) || 0;
     var timer = null;
 
+    /* Chargement à la demande : une photo n'est téléchargée que lorsque
+       c'est bientôt son tour. Sans cela, les slides étant superposées, le
+       navigateur les considère toutes visibles et les charge d'un bloc. */
+    function precharger(i) {
+      var img = slides[(i + slides.length) % slides.length].querySelector('img');
+      if (!img || !img.getAttribute('data-src')) return;
+      var srcset = img.getAttribute('data-srcset');
+      if (srcset) { img.setAttribute('srcset', srcset); img.removeAttribute('data-srcset'); }
+      img.setAttribute('src', img.getAttribute('data-src'));
+      img.removeAttribute('data-src');
+    }
+
     function goTo(i) {
       slides[index].classList.remove('is-active');
       index = (i + slides.length) % slides.length;
       slides[index].classList.add('is-active');
+      precharger(index + 1); /* la suivante est prête avant d'être demandée */
     }
+
+    precharger(index);
+    precharger(index + 1);
 
     function next() { goTo(index + 1); }
     function prev() { goTo(index - 1); }

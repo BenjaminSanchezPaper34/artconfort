@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#000000">
 
   <!-- ===== SEO ===== -->
   <title>Art &amp; Confort | Sellerie auto, moto, camping-car &amp; ameublement – Bassin de Thau (Hérault)</title>
@@ -80,7 +82,7 @@
       {
         "@type": "Question",
         "name": "Où se trouve l'atelier de sellerie ?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Au 185 route de Campagnan à Paulhan (34320), dans l'Hérault — à environ 30 minutes de Montpellier et de Béziers, 15 minutes de Pézenas et de Clermont-l'Hérault, avec un accès rapide par l'A75 et l'A9." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Au 185 route de Campagnan à Paulhan (34320), dans l'Hérault, à environ 30 minutes de Montpellier et de Béziers, 15 minutes de Pézenas et de Clermont-l'Hérault, avec un accès rapide par l'A75 et l'A9." }
       },
       {
         "@type": "Question",
@@ -109,13 +111,16 @@
   <!-- Police Outfit variable auto-hébergée (toutes graisses, latin complet) -->
   <link rel="preload" href="/assets/fonts/outfit-variable.woff2" as="font" type="font/woff2" crossorigin>
 
-  <link rel="stylesheet" href="/assets/css/style.css?v=7">
+  <link rel="stylesheet" href="/assets/css/style.css?v=8">
 
-  <!-- GSAP + ScrollTrigger + Lenis (defer : n'impactent pas le rendu initial) -->
-  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
-  <script defer src="/assets/js/main.js?v=3"></script>
+  <!-- GSAP + ScrollTrigger + Lenis, auto-hébergés (aucune requête vers un CDN tiers) -->
+  <script defer src="/assets/js/vendor/gsap.min.js"></script>
+  <script defer src="/assets/js/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="/assets/js/vendor/lenis.min.js"></script>
+  <script defer src="/assets/js/main.js?v=4"></script>
+
+  <!-- Mesure d'audience Vercel : sans cookie, sans donnée personnelle, servie par notre domaine -->
+  <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
 
@@ -189,13 +194,13 @@
             <figure class="slideshow__slide is-active">
               <img src="/assets/img/hero-1-1600.webp" srcset="/assets/img/hero-1-800.webp 800w, /assets/img/hero-1-1600.webp 1600w" sizes="(max-width: 1000px) 94vw, 920px" width="1280" height="590" alt="Selle de moto refaite sur mesure, plis noirs et base blanche – Art & Confort" fetchpriority="low">
             </figure>
-            <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/hero-2-1600.webp" srcset="/assets/img/hero-2-800.webp 800w, /assets/img/hero-2-1600.webp 1600w" sizes="(max-width: 1000px) 94vw, 920px" alt="Détail des plis surpiqués d'une selle de moto restaurée"></figure>
-            <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/hero-3-1600.webp" srcset="/assets/img/hero-3-800.webp 800w, /assets/img/hero-3-1600.webp 1600w" sizes="(max-width: 1000px) 94vw, 920px" alt="Sièges auto anciens retapissés en simili noir avec passepoil blanc"></figure>
-            <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/hero-4-1600.webp" srcset="/assets/img/hero-4-800.webp 800w, /assets/img/hero-4-1600.webp 1600w" sizes="(max-width: 1000px) 94vw, 920px" alt="Coussin de banquette de camping-car refait sur mesure"></figure>
-            <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/hero-5-1600.webp" srcset="/assets/img/hero-5-800.webp 800w, /assets/img/hero-5-1600.webp 1600w" sizes="(max-width: 1000px) 94vw, 920px" alt="Selle de moto noire avec surpiqûres rouges et bleues"></figure>
-            <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/hero-6-1600.webp" srcset="/assets/img/hero-6-800.webp 800w, /assets/img/hero-6-1600.webp 1600w" sizes="(max-width: 1000px) 94vw, 920px" alt="Coussin sur mesure en tissu technique gris chiné"></figure>
-            <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/hero-7-1600.webp" srcset="/assets/img/hero-7-800.webp 800w, /assets/img/hero-7-1600.webp 1600w" sizes="(max-width: 1000px) 94vw, 920px" alt="Selle capitonnée en cuir marron cousue main"></figure>
-            <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/hero-8-1600.webp" srcset="/assets/img/hero-8-800.webp 800w, /assets/img/hero-8-1600.webp 1600w" sizes="(max-width: 1000px) 94vw, 920px" alt="Capitonnage losanges surpiqué – détail d'une selle sur mesure"></figure>
+            <figure class="slideshow__slide"><img loading="lazy" data-src="/assets/img/hero-2-1600.webp" data-srcset="/assets/img/hero-2-800.webp 800w, /assets/img/hero-2-1600.webp 1600w" sizes="(max-width: 1000px) 94vw, 920px" alt="Détail des plis surpiqués d'une selle de moto restaurée"></figure>
+            <figure class="slideshow__slide"><img loading="lazy" data-src="/assets/img/hero-3-1600.webp" data-srcset="/assets/img/hero-3-800.webp 800w, /assets/img/hero-3-1600.webp 1600w" sizes="(max-width: 1000px) 94vw, 920px" alt="Sièges auto anciens retapissés en simili noir avec passepoil blanc"></figure>
+            <figure class="slideshow__slide"><img loading="lazy" data-src="/assets/img/hero-4-1600.webp" data-srcset="/assets/img/hero-4-800.webp 800w, /assets/img/hero-4-1600.webp 1600w" sizes="(max-width: 1000px) 94vw, 920px" alt="Coussin de banquette de camping-car refait sur mesure"></figure>
+            <figure class="slideshow__slide"><img loading="lazy" data-src="/assets/img/hero-5-1600.webp" data-srcset="/assets/img/hero-5-800.webp 800w, /assets/img/hero-5-1600.webp 1600w" sizes="(max-width: 1000px) 94vw, 920px" alt="Selle de moto noire avec surpiqûres rouges et bleues"></figure>
+            <figure class="slideshow__slide"><img loading="lazy" data-src="/assets/img/hero-6-1600.webp" data-srcset="/assets/img/hero-6-800.webp 800w, /assets/img/hero-6-1600.webp 1600w" sizes="(max-width: 1000px) 94vw, 920px" alt="Coussin sur mesure en tissu technique gris chiné"></figure>
+            <figure class="slideshow__slide"><img loading="lazy" data-src="/assets/img/hero-7-1600.webp" data-srcset="/assets/img/hero-7-800.webp 800w, /assets/img/hero-7-1600.webp 1600w" sizes="(max-width: 1000px) 94vw, 920px" alt="Selle capitonnée en cuir marron cousue main"></figure>
+            <figure class="slideshow__slide"><img loading="lazy" data-src="/assets/img/hero-8-1600.webp" data-srcset="/assets/img/hero-8-800.webp 800w, /assets/img/hero-8-1600.webp 1600w" sizes="(max-width: 1000px) 94vw, 920px" alt="Capitonnage losanges surpiqué – détail d'une selle sur mesure"></figure>
           </div>
           <button class="slideshow__btn slideshow__btn--prev" type="button" aria-label="Image précédente">&lt;</button>
           <button class="slideshow__btn slideshow__btn--next" type="button" aria-label="Image suivante">&gt;</button>
@@ -216,9 +221,9 @@
           <div class="slideshow slideshow--card" data-slideshow>
             <div class="slideshow__track">
               <figure class="slideshow__slide is-active"><img loading="lazy" src="/assets/img/ameublement-1-800.webp" srcset="/assets/img/ameublement-1-800.webp 800w, /assets/img/ameublement-1-1200.webp 1200w" sizes="(max-width: 767px) 94vw, 424px" alt="Bergère ancienne retapissée en tissu rayé rose et beige"></figure>
-              <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/ameublement-2-800.webp" srcset="/assets/img/ameublement-2-800.webp 800w, /assets/img/ameublement-2-1200.webp 1200w" sizes="(max-width: 767px) 94vw, 424px" alt="Dossier de chaise recouvert de simili rouge avec poignée intégrée"></figure>
-              <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/ameublement-3-800.webp" srcset="/assets/img/ameublement-3-800.webp 800w, /assets/img/ameublement-3-1200.webp 1200w" sizes="(max-width: 767px) 94vw, 424px" alt="Fauteuil bridge rénové en simili vert et velours côtelé noir"></figure>
-              <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/ameublement-4-800.webp" srcset="/assets/img/ameublement-4-800.webp 800w, /assets/img/ameublement-4-1200.webp 1200w" sizes="(max-width: 767px) 94vw, 424px" alt="Fauteuil de style retapissé en velours argenté, finition cloutée"></figure>
+              <figure class="slideshow__slide"><img loading="lazy" data-src="/assets/img/ameublement-2-800.webp" data-srcset="/assets/img/ameublement-2-800.webp 800w, /assets/img/ameublement-2-1200.webp 1200w" sizes="(max-width: 767px) 94vw, 424px" alt="Dossier de chaise recouvert de simili rouge avec poignée intégrée"></figure>
+              <figure class="slideshow__slide"><img loading="lazy" data-src="/assets/img/ameublement-3-800.webp" data-srcset="/assets/img/ameublement-3-800.webp 800w, /assets/img/ameublement-3-1200.webp 1200w" sizes="(max-width: 767px) 94vw, 424px" alt="Fauteuil bridge rénové en simili vert et velours côtelé noir"></figure>
+              <figure class="slideshow__slide"><img loading="lazy" data-src="/assets/img/ameublement-4-800.webp" data-srcset="/assets/img/ameublement-4-800.webp 800w, /assets/img/ameublement-4-1200.webp 1200w" sizes="(max-width: 767px) 94vw, 424px" alt="Fauteuil de style retapissé en velours argenté, finition cloutée"></figure>
             </div>
             <button class="slideshow__btn slideshow__btn--prev" type="button" aria-label="Image précédente">&lt;</button>
             <button class="slideshow__btn slideshow__btn--next" type="button" aria-label="Image suivante">&gt;</button>
@@ -235,15 +240,15 @@
           <div class="slideshow slideshow--card" data-slideshow>
             <div class="slideshow__track">
               <figure class="slideshow__slide is-active"><img loading="lazy" src="/assets/img/sellerie-1-800.webp" srcset="/assets/img/sellerie-1-800.webp 800w, /assets/img/sellerie-1-1200.webp 1200w" sizes="(max-width: 767px) 94vw, 424px" alt="Sièges de cabriolet retapissés en tissu à carreaux blanc"></figure>
-              <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/sellerie-2-800.webp" srcset="/assets/img/sellerie-2-800.webp 800w, /assets/img/sellerie-2-1200.webp 1200w" sizes="(max-width: 767px) 94vw, 424px" alt="Siège pliant de voiture ancienne refait en simili noir et blanc"></figure>
-              <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/sellerie-3-800.webp" srcset="/assets/img/sellerie-3-800.webp 800w, /assets/img/sellerie-3-1200.webp 1200w" sizes="(max-width: 767px) 94vw, 424px" alt="Appuie-tête restauré en cuir beige et tissu d'origine"></figure>
-              <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/sellerie-4-800.webp" srcset="/assets/img/sellerie-4-800.webp 800w, /assets/img/sellerie-4-1200.webp 1200w" sizes="(max-width: 767px) 94vw, 424px" alt="Sièges de fourgon retapissés dans leur tissu d'origine"></figure>
-              <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/sellerie-5-800.webp" srcset="/assets/img/sellerie-5-800.webp 800w, /assets/img/sellerie-5-1200.webp 1200w" sizes="(max-width: 767px) 94vw, 424px" alt="Siège auto regarni en velours rouge – détail des coutures"></figure>
-              <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/sellerie-6-800.webp" srcset="/assets/img/sellerie-6-800.webp 800w, /assets/img/sellerie-6-1200.webp 1200w" sizes="(max-width: 767px) 94vw, 424px" alt="Siège complet restauré en velours rouge"></figure>
-              <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/sellerie-7-800.webp" srcset="/assets/img/sellerie-7-800.webp 800w, /assets/img/sellerie-7-1200.webp 1200w" sizes="(max-width: 767px) 94vw, 424px" alt="Siège vintage restauré en simili noir avec passepoil blanc"></figure>
-              <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/sellerie-8-800.webp" srcset="/assets/img/sellerie-8-800.webp 800w, /assets/img/sellerie-8-1200.webp 1200w" sizes="(max-width: 767px) 94vw, 424px" alt="Intérieur de voiture de collection aux sièges refaits en simili noir"></figure>
-              <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/sellerie-9-800.webp" srcset="/assets/img/sellerie-9-800.webp 800w, /assets/img/sellerie-9-1200.webp 1200w" sizes="(max-width: 767px) 94vw, 424px" alt="Appuie-têtes recouverts de tissu à motifs dans l'atelier"></figure>
-              <figure class="slideshow__slide"><img loading="lazy" src="/assets/img/sellerie-10-800.webp" srcset="/assets/img/sellerie-10-800.webp 800w, /assets/img/sellerie-10-1200.webp 1200w" sizes="(max-width: 767px) 94vw, 424px" alt="Siège regarni en tissu chiné et simili marron"></figure>
+              <figure class="slideshow__slide"><img loading="lazy" data-src="/assets/img/sellerie-2-800.webp" data-srcset="/assets/img/sellerie-2-800.webp 800w, /assets/img/sellerie-2-1200.webp 1200w" sizes="(max-width: 767px) 94vw, 424px" alt="Siège pliant de voiture ancienne refait en simili noir et blanc"></figure>
+              <figure class="slideshow__slide"><img loading="lazy" data-src="/assets/img/sellerie-3-800.webp" data-srcset="/assets/img/sellerie-3-800.webp 800w, /assets/img/sellerie-3-1200.webp 1200w" sizes="(max-width: 767px) 94vw, 424px" alt="Appuie-tête restauré en cuir beige et tissu d'origine"></figure>
+              <figure class="slideshow__slide"><img loading="lazy" data-src="/assets/img/sellerie-4-800.webp" data-srcset="/assets/img/sellerie-4-800.webp 800w, /assets/img/sellerie-4-1200.webp 1200w" sizes="(max-width: 767px) 94vw, 424px" alt="Sièges de fourgon retapissés dans leur tissu d'origine"></figure>
+              <figure class="slideshow__slide"><img loading="lazy" data-src="/assets/img/sellerie-5-800.webp" data-srcset="/assets/img/sellerie-5-800.webp 800w, /assets/img/sellerie-5-1200.webp 1200w" sizes="(max-width: 767px) 94vw, 424px" alt="Siège auto regarni en velours rouge – détail des coutures"></figure>
+              <figure class="slideshow__slide"><img loading="lazy" data-src="/assets/img/sellerie-6-800.webp" data-srcset="/assets/img/sellerie-6-800.webp 800w, /assets/img/sellerie-6-1200.webp 1200w" sizes="(max-width: 767px) 94vw, 424px" alt="Siège complet restauré en velours rouge"></figure>
+              <figure class="slideshow__slide"><img loading="lazy" data-src="/assets/img/sellerie-7-800.webp" data-srcset="/assets/img/sellerie-7-800.webp 800w, /assets/img/sellerie-7-1200.webp 1200w" sizes="(max-width: 767px) 94vw, 424px" alt="Siège vintage restauré en simili noir avec passepoil blanc"></figure>
+              <figure class="slideshow__slide"><img loading="lazy" data-src="/assets/img/sellerie-8-800.webp" data-srcset="/assets/img/sellerie-8-800.webp 800w, /assets/img/sellerie-8-1200.webp 1200w" sizes="(max-width: 767px) 94vw, 424px" alt="Intérieur de voiture de collection aux sièges refaits en simili noir"></figure>
+              <figure class="slideshow__slide"><img loading="lazy" data-src="/assets/img/sellerie-9-800.webp" data-srcset="/assets/img/sellerie-9-800.webp 800w, /assets/img/sellerie-9-1200.webp 1200w" sizes="(max-width: 767px) 94vw, 424px" alt="Appuie-têtes recouverts de tissu à motifs dans l'atelier"></figure>
+              <figure class="slideshow__slide"><img loading="lazy" data-src="/assets/img/sellerie-10-800.webp" data-srcset="/assets/img/sellerie-10-800.webp 800w, /assets/img/sellerie-10-1200.webp 1200w" sizes="(max-width: 767px) 94vw, 424px" alt="Siège regarni en tissu chiné et simili marron"></figure>
             </div>
             <button class="slideshow__btn slideshow__btn--prev" type="button" aria-label="Image précédente">&lt;</button>
             <button class="slideshow__btn slideshow__btn--next" type="button" aria-label="Image suivante">&gt;</button>
@@ -271,13 +276,13 @@
         <h2 class="local__titre reveal">votre sellier garnisseur dans l'hérault</h2>
 
         <div class="card local__card reveal">
-          <p>Installé à <strong>Paulhan</strong>, à quelques minutes de l'A75 entre <strong>Montpellier et Béziers</strong>, l'atelier accueille des clients venus de tout l'Hérault — Sète, Agde, Mèze et le bassin de Thau, Pézenas, Clermont-l'Hérault — et des départements voisins&nbsp;: la sellerie artisanale est un savoir-faire rare, le déplacement vaut le travail soigné.</p>
+          <p>Installé à <strong>Paulhan</strong>, à quelques minutes de l'A75 entre <strong>Montpellier et Béziers</strong>, l'atelier accueille des clients venus de tout l'Hérault (Sète, Agde, Mèze et le bassin de Thau, Pézenas, Clermont-l'Hérault) et des départements voisins&nbsp;: la sellerie artisanale est un savoir-faire rare, le déplacement vaut le travail soigné.</p>
         </div>
 
         <ul class="local__services reveal">
           <li>
             <h3><svg class="icone" aria-hidden="true"><use href="#i-auto"/></svg>Sellerie automobile</h3>
-            <p>Sièges, pavillons, planches de bord et portières — voitures anciennes et de collection.</p>
+            <p>Sièges, pavillons, planches de bord et portières : voitures anciennes et de collection.</p>
           </li>
           <li>
             <h3><svg class="icone" aria-hidden="true"><use href="#i-moto"/></svg>Selles de moto sur mesure</h3>
@@ -297,7 +302,7 @@
           <h3><svg class="icone" aria-hidden="true"><use href="#i-question"/></svg>Questions fréquentes</h3>
           <details>
             <summary>Où se trouve l'atelier de sellerie&nbsp;?</summary>
-            <p>Au 185 route de Campagnan à Paulhan (34320), dans l'Hérault — à environ 30&nbsp;minutes de Montpellier et de Béziers, 15&nbsp;minutes de Pézenas et de Clermont-l'Hérault, avec un accès rapide par l'A75 et l'A9.</p>
+            <p>Au 185 route de Campagnan à Paulhan (34320), dans l'Hérault, à environ 30&nbsp;minutes de Montpellier et de Béziers, 15&nbsp;minutes de Pézenas et de Clermont-l'Hérault, avec un accès rapide par l'A75 et l'A9.</p>
           </details>
           <details>
             <summary>Quels types de sellerie réalisez-vous&nbsp;?</summary>

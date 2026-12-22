@@ -3,12 +3,100 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://sellerie-herault.fr/</loc>
-    <lastmod>2026-07-28</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://sellerie-herault.fr/assets/img/og-image.jpg</image:loc>
-      <image:title>Art &amp; Confort – Sellerie autour du bassin de Thau</image:title>
+      <image:title>Art &amp; Confort, sellerie autour du bassin de Thau</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sellerie-herault.fr/assets/img/hero-1-1600.webp</image:loc>
+      <image:title>Selle de moto refaite sur mesure, plis noirs et base blanche – Art &amp; Confort</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sellerie-herault.fr/assets/img/hero-2-1600.webp</image:loc>
+      <image:title>Détail des plis surpiqués d'une selle de moto restaurée</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sellerie-herault.fr/assets/img/hero-3-1600.webp</image:loc>
+      <image:title>Sièges auto anciens retapissés en simili noir avec passepoil blanc</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sellerie-herault.fr/assets/img/hero-4-1600.webp</image:loc>
+      <image:title>Coussin de banquette de camping-car refait sur mesure</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sellerie-herault.fr/assets/img/hero-5-1600.webp</image:loc>
+      <image:title>Selle de moto noire avec surpiqûres rouges et bleues</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sellerie-herault.fr/assets/img/hero-6-1600.webp</image:loc>
+      <image:title>Coussin sur mesure en tissu technique gris chiné</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sellerie-herault.fr/assets/img/hero-7-1600.webp</image:loc>
+      <image:title>Selle capitonnée en cuir marron cousue main</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sellerie-herault.fr/assets/img/hero-8-1600.webp</image:loc>
+      <image:title>Capitonnage losanges surpiqué – détail d'une selle sur mesure</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sellerie-herault.fr/assets/img/ameublement-1-1200.webp</image:loc>
+      <image:title>Bergère ancienne retapissée en tissu rayé rose et beige</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sellerie-herault.fr/assets/img/ameublement-2-1200.webp</image:loc>
+      <image:title>Dossier de chaise recouvert de simili rouge avec poignée intégrée</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sellerie-herault.fr/assets/img/ameublement-3-1200.webp</image:loc>
+      <image:title>Fauteuil bridge rénové en simili vert et velours côtelé noir</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sellerie-herault.fr/assets/img/ameublement-4-1200.webp</image:loc>
+      <image:title>Fauteuil de style retapissé en velours argenté, finition cloutée</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sellerie-herault.fr/assets/img/sellerie-1-1200.webp</image:loc>
+      <image:title>Sièges de cabriolet retapissés en tissu à carreaux blanc</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sellerie-herault.fr/assets/img/sellerie-2-1200.webp</image:loc>
+      <image:title>Siège pliant de voiture ancienne refait en simili noir et blanc</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sellerie-herault.fr/assets/img/sellerie-3-1200.webp</image:loc>
+      <image:title>Appuie-tête restauré en cuir beige et tissu d'origine</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sellerie-herault.fr/assets/img/sellerie-4-1200.webp</image:loc>
+      <image:title>Sièges de fourgon retapissés dans leur tissu d'origine</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sellerie-herault.fr/assets/img/sellerie-5-1200.webp</image:loc>
+      <image:title>Siège auto regarni en velours rouge – détail des coutures</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sellerie-herault.fr/assets/img/sellerie-6-1200.webp</image:loc>
+      <image:title>Siège complet restauré en velours rouge</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sellerie-herault.fr/assets/img/sellerie-7-1200.webp</image:loc>
+      <image:title>Siège vintage restauré en simili noir avec passepoil blanc</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sellerie-herault.fr/assets/img/sellerie-8-1200.webp</image:loc>
+      <image:title>Intérieur de voiture de collection aux sièges refaits en simili noir</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sellerie-herault.fr/assets/img/sellerie-9-1200.webp</image:loc>
+      <image:title>Appuie-têtes recouverts de tissu à motifs dans l'atelier</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sellerie-herault.fr/assets/img/sellerie-10-1200.webp</image:loc>
+      <image:title>Siège regarni en tissu chiné et simili marron</image:title>
     </image:image>
   </url>
 </urlset>
